@@ -1,0 +1,202 @@
+[
+    {
+        "producto": "Teclado Mecánico",
+        "precio": 45.99,
+        "cantidad": 12
+    },
+    {
+        "producto": "Mouse Óptico",
+        "precio": 15.5,
+        "cantidad": 3
+    },
+    {
+        "producto": "Monitor 24 Pulgadas",
+        "precio": 180.0,
+        "cantidad": 8
+    },
+    {
+        "producto": "Cable HDMI 2m",
+        "precio": 8.25,
+        "cantidad": 25
+    },
+    {
+        "producto": "Auriculares Gamer",
+        "precio": 60.0,
+        "cantidad": 4
+    },
+    {
+        "producto": "Alfombrilla XL",
+        "precio": 12.99,
+        "cantidad": 15
+    },
+    {
+        "producto": "Webcam HD",
+        "precio": 35.0,
+        "cantidad": 2
+    },
+    {
+        "producto": "Adaptador USB-C",
+        "precio": 10.0,
+        "cantidad": 30
+    },
+    {
+        "producto": "Disco Duro Externo 1TB",
+        "precio": 55.0,
+        "cantidad": 6
+    },
+    {
+        "producto": "Memoria USB 64GB",
+        "precio": 12.5,
+        "cantidad": 40
+    },
+    {
+        "producto": "Silla Ergonómica",
+        "precio": 210.0,
+        "cantidad": 3
+    },
+    {
+        "producto": "Lámpara de Escritorio",
+        "precio": 25.0,
+        "cantidad": 10
+    },
+    {
+        "producto": "Hub USB 3.0",
+        "precio": 18.0,
+        "cantidad": 7
+    },
+    {
+        "producto": "Tarjeta SD 128GB",
+        "precio": 22.0,
+        "cantidad": 18
+    },
+    {
+        "producto": "Altavoces Bluetooth",
+        "precio": 40.0,
+        "cantidad": 5
+    },
+    {
+        "producto": "Micrófono Condensador",
+        "precio": 85.0,
+        "cantidad": 3
+    },
+    {
+        "producto": "Teclado Inalámbrico",
+        "precio": 30.0,
+        "cantidad": 14
+    },
+    {
+        "producto": "Mouse Pad Gel",
+        "precio": 9.5,
+        "cantidad": 22
+    },
+    {
+        "producto": "Soporte para Laptop",
+        "precio": 28.0,
+        "cantidad": 9
+    },
+    {
+        "producto": "Cable Ethernet 5m",
+        "precio": 6.5,
+        "cantidad": 50
+    },
+    {
+        "producto": "Pasta Térmica",
+        "precio": 7.0,
+        "cantidad": 11
+    },
+    {
+        "producto": "Ventilador PC 120mm",
+        "precio": 12.0,
+        "cantidad": 4
+    },
+    {
+        "producto": "Batería Portátil",
+        "precio": 32.0,
+        "cantidad": 13
+    },
+    {
+        "producto": "Cargador Universal",
+        "precio": 20.0,
+        "cantidad": 8
+    },
+    {
+        "producto": "Limpiador de Pantallas",
+        "precio": 5.0,
+        "cantidad": 20
+    },
+    {
+        "producto": "Protector de Teclado",
+        "precio": 4.5,
+        "cantidad": 1
+    },
+    {
+        "producto": "Mochila para Laptop",
+        "precio": 45.0,
+        "cantidad": 10
+    },
+    {
+        "producto": "Lector de Tarjetas",
+        "precio": 14.0,
+        "cantidad": 6
+    },
+    {
+        "producto": "Router Wi-Fi 6",
+        "precio": 120.0,
+        "cantidad": 2
+    },
+    {
+        "producto": "Repetidor de Señal",
+        "precio": 25.0,
+        "cantidad": 15
+    },
+    {
+        "producto": "Cable DisplayPort",
+        "precio": 11.0,
+        "cantidad": 12
+    },
+    {
+        "producto": "Convertidor VGA a HDMI",
+        "precio": 15.0,
+        "cantidad": 5
+    },
+    {
+        "producto": "Gabinete Mid-Tower",
+        "precio": 75.0,
+        "cantidad": 7
+    },
+    {
+        "producto": "Fuente de Poder 600W",
+        "precio": 65.0,
+        "cantidad": 4
+    },
+    {
+        "producto": "Memoria RAM 8GB",
+        "precio": 35.0,
+        "cantidad": 20
+    },
+    {
+        "producto": "SSD 500GB NVMe",
+        "precio": 50.0,
+        "cantidad": 11
+    },
+    {
+        "producto": "Joystick Genérico",
+        "precio": 18.5,
+        "cantidad": 9
+    },
+    {
+        "producto": "Pilas Recargables AA",
+        "precio": 12.0,
+        "cantidad": 30
+    },
+    {
+        "producto": "Cámara de Seguridad",
+        "precio": 48.0,
+        "cantidad": 3
+    },
+    {
+        "producto": "Organizador de Cables",
+        "precio": 3.5,
+        "cantidad": 100
+    }
+]

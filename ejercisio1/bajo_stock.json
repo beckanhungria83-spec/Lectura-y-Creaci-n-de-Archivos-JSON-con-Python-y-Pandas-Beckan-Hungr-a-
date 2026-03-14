@@ -1,0 +1,62 @@
+[
+    {
+        "producto": "Mouse Óptico",
+        "precio": 15.5,
+        "cantidad": 3
+    },
+    {
+        "producto": "Auriculares Gamer",
+        "precio": 60.0,
+        "cantidad": 4
+    },
+    {
+        "producto": "Webcam HD",
+        "precio": 35.0,
+        "cantidad": 2
+    },
+    {
+        "producto": "Silla Ergonómica",
+        "precio": 210.0,
+        "cantidad": 3
+    },
+    {
+        "producto": "Altavoces Bluetooth",
+        "precio": 40.0,
+        "cantidad": 5
+    },
+    {
+        "producto": "Micrófono Condensador",
+        "precio": 85.0,
+        "cantidad": 3
+    },
+    {
+        "producto": "Ventilador PC 120mm",
+        "precio": 12.0,
+        "cantidad": 4
+    },
+    {
+        "producto": "Protector de Teclado",
+        "precio": 4.5,
+        "cantidad": 1
+    },
+    {
+        "producto": "Router Wi-Fi 6",
+        "precio": 120.0,
+        "cantidad": 2
+    },
+    {
+        "producto": "Convertidor VGA a HDMI",
+        "precio": 15.0,
+        "cantidad": 5
+    },
+    {
+        "producto": "Fuente de Poder 600W",
+        "precio": 65.0,
+        "cantidad": 4
+    },
+    {
+        "producto": "Cámara de Seguridad",
+        "precio": 48.0,
+        "cantidad": 3
+    }
+]
